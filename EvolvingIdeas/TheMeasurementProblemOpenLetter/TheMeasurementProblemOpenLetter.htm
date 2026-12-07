@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>The Measurement Problem: an open letter to physicists</title>
+    <link href="../../../styleSheet.css" rel="stylesheet" type="text/css" />
+    <style>
+        body {
+            color: #444444; /* dark grey text */
+            background-color: #FFFFFF;
+            font-family: Verdana, Arial, Geneva, Sans-Serif;
+            font-size: 12px;
+            line-height: 20px;
+            margin: 30px 30px 1600px 30px; /* margin-bottom allows scrolling to lowest internal link */
+            width: 501px;
+        }
+
+        h1 {
+            font-family: Lucida Sans Unicode, Verdana, Arial, Geneva, Sans-Serif;
+            font-size: 18px;
+            font-weight: normal;
+            margin-top: 14px;
+            margin-bottom: 14px
+        }
+
+        h2 {
+            font-family: Verdana, Arial, Geneva, Sans-Serif;
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 8px;
+            margin-bottom: 10px
+        }
+
+            h2.large {
+                font-size: 13px;
+            }
+
+        h3 {
+            font-family: Verdana, Arial, Geneva, Sans-Serif;
+            font-size: 11px;
+            font-weight: bold;
+            margin-top: 8px;
+            margin-bottom: 10px
+        }
+
+        h4 {
+            font-family: Verdana, Arial, Geneva, Sans-Serif;
+            font-size: 11px;
+            font-weight: bold;
+            font-style: italic;
+            margin-top: 8px;
+            margin-bottom: 10px
+        }
+
+        .small { /*div, span */
+            font-size: 8.25pt;
+            line-height: 150%;
+        }
+
+        div {
+            margin: 3px 0 6px 0;
+            padding: 0;
+        }
+
+            div.note /* div: a note in a blue frame */ {
+                font-size: 8.25pt;
+                line-height: 150%;
+                padding: 10px 20px 10px 20px;
+                border: 1px solid #1010C6
+            }
+
+            div.appendixNote /* div: a note in a green frame */ {
+                font-size: 8.25pt;
+                line-height: 150%;
+                padding: 10px 20px 10px 20px;
+                border: 1px solid #10C610; /*#0A0;*/
+                margin: 0;
+            }
+
+            div.indent1 {
+                padding: 0 0 0 15pt;
+                font-size: 8.25pt;
+                line-height: 150%;
+                margin: 0;
+            }
+
+            div.timeDiv {
+                margin: 14px 0 6px 0;
+                padding: 0;
+            }
+
+            div.emailQuote {
+                border-left: 1px solid blue;
+                padding-left: 10px;
+            }
+
+        section.footnotes {
+            border: 2px solid #10C610;
+            margin-top: 10px;
+            padding: 0 20px 0 20px;
+        }
+
+        pre {
+            width: 510px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+            margin-left: 25px;
+        }
+
+        span.code {
+            font-family: monospace;
+        }
+
+        .todo {
+            background-color: #FFCCCC;
+        }
+
+        div.todoRemark {
+            color: red;
+            background-color: yellow;
+            font-weight: bold;
+        }
+
+        .smallLineHeight /* div, table */ {
+            font-size: 8.25pt;
+            line-height: 150%;
+            margin: 1.25px 0 2px 0;
+            padding: 0;
+        }
+
+        hr.hrTitle {
+            border-style: none;
+            height: 2px;
+            background-color: #1010C6;
+            margin: 6px 0 6px 0;
+        }
+
+        hr.hrSection {
+            border-style: none;
+            height: 2px;
+            background-color: #1010C6;
+            margin: 16px 0 12px 0;
+        }
+
+        hr.internal {
+            border-style: none;
+            height: 1px;
+            background-color: #1010C6;
+            margin: 10px 0 8px 0;
+        }
+
+        hr.appendixInternal {
+            border-style: none;
+            height: 2px;
+            background-color: #10C610;
+            margin: 10px 0 8px 0;
+        }
+
+        hr.internalShort {
+            border-style: none;
+            height: 1px;
+            background-color: #1010C6;
+            margin: 10px 400px 8px 0;
+            padding: 0;
+        }
+
+        hr.footnote {
+            border-style: none;
+            height: 1px;
+            width: 150px;
+            text-align: left;
+            background-color: #1010C6;
+            margin: 10px 0 4px 0;
+        }
+
+        ul, ol {
+            margin-top: 0;
+            margin-bottom: 0;
+            margin-left: 40px;
+            padding-left: 0;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1 style="padding-bottom: 0; margin-bottom: 0">The Measurement Problem</h1>
+        <div style="padding-top: 0; margin-top: 0">
+            <em>an open letter to physicists</em>
+        </div>
+        <div class="small"><em>James Ingram, 6th December 2026</em></div>
+    </center>
+    <hr class="hrTitle" style="margin: 12px 0 12px 0" />
+    <div>Dear physicists,</div>
+    <div>This letter describes a way of thinking about the Measurement Problem in physics, using <span class="spanUnderline">two precisely defined time types</span> (perceivedTime and physicalTime) and Donald Hoffman’s <span class="spanUnderline"> <em>Interface Theory of Perception</em></span>.<br />
+        The “collapse of the wave function” in the double-slit experiment is used as an example. </div>
+    <div>
+        Any thoughts, corrections, comments or advice would be very welcome and, with the writers’ permission, will be added to the end of this page.<br />
+        Versions of this letter have also been sent directly to a few specific physicists and science communicators.
+    </div>
+    <div>I’m not a physicist, but I was the composer Karlheinz Stockhausen’s principal copyist from 1974 to 2000, and have been thinking hard about time and the 20th-century music notation crisis since the beginning of my career. Getting to the bottom of that crisis involved defining two distinct types of time: the time in which musicians perform (perceivedTime) and clock time (physicalTime). For details see <a target="_blank" href="https://james-ingram-act-two.de/writings/SongSix/EvolvingIdeas/InDefenceOfLiteracy/InDefenceOfLiteracy.twoTypesOfTime.html">The two types of time</a> in my 2024 essay <em>In Defence of Literacy</em>.</div>
+    <div>My understanding of maths and physics is at a good undergraduate level, though probably a bit better. (I passed A-levels in pure maths, applied maths and physics in England in 1966, and have been following several YouTube maths and physics channels for some time. I have been programming computers since 1981.)</div>
+    <div>As far as I know, the scientific details are correct in the following account, but I’ve been using Claude (an AI assistant) for brainstorming, so some things may need to be checked.</div>
+    <h2 id="theTwoTypesOfTime" class="large">The two types of time</h2>
+    <ul>
+        <li>
+            <strong>perceivedTime</strong>: <em>now</em> plus memories. Events exist as such only for an observer in perceivedTime. perceivedTime has an arrow whose direction is the direction in which memories accumulate.
+        </li>
+        <li>
+            <strong>physicalTime</strong>: the time used in physicists’ mathematical models, defined by relating an unchanging perceived object (a pendulum or crystal) to a perceived event. physicalTime has no <em>now</em> and no arrow. Running it “backwards” in a model is a modelling choice.<br />
+                Note carefully that:
+                <ul style="margin-left:16px">
+                    <li>The definition of physicalTime depends on perceivedTime.</li>
+                    <li>The mathematical symbols in the model are perceived, but they model spacetime, which is on the other side of Hoffman’s <em>Interface</em> (see below).</li>
+                </ul>
+        </li>
+    </ul>
+    <div>
+        Corresponding spatial definitions also exist:
+        <ul>
+            <li><strong>perceivedSpace</strong> has <em>here</em>, corresponding to <strong>perceivedTime</strong>’s now.</li>
+            <li><strong>physicalSpace</strong> is the space in physicists’ mathematical models, defined using perceived objects in perceivedSpace (e.g. measuring rods). <strong>physicalSpace</strong> has no <em>here</em>.</li>
+        </ul>
+    </div>
+    <h2 id="hoffmans-interface-theory-of-perception" class="large">Hoffman’s <em>Interface Theory of Perception</em></h2>
+    <div>Prof. Hoffman’s <a target="_blank" href="https://sites.socsci.uci.edu/~ddhoff/interface.pdf"><em>Interface Theory of Perception</em></a> says that what we perceive with our senses is a simplified version of the underlying reality (including spacetime) and that the simplification is done by an interface implemented by our brains. In a short 2015 <a target="_blank" href="https://www.youtube.com/watch?v=oYp5XuGYqqY">TED talk</a> he compares his <em>Interface</em> with a computer’s desktop interface: it would be impossible to understand the underlying hardware and stored bits directly, but the virtual objects on the desktop give us the information we actually need.<br />
+        Hoffman has now become the founding scientific director of the <a target="_blank" href="https://traceinstitute.org/">Trace Institute</a>.
+        </div>
+    <div>An idea very similar to Hoffman’s <em>Interface</em> appears in Bernardo Kastrup’s “dashboard” metaphor. See his <a target="_blank" href="https://www.youtube.com/watch?v=hDbCTxm6_Ps">Introduction to Analytic Idealism</a>.</div>
+
+    <div>Basically, I think my two kinds of time are on different sides of Hoffman’s <em>Interface</em>, and it has recently occurred to me that this might explain why the wave function appears to “collapse” when observed in the double-slit experiment.
+    </div>
+
+    <h2 id="collapse-of-the-wave-function" class="large">Collapse of the wave function</h2>
+    <div>To get us on the same page: There are Wikipedia articles about the well known <a target="_blank" href="https://en.wikipedia.org/wiki/Measurement_problem">Measurement Problem</a> and <a target="_blank" href="https://en.wikipedia.org/wiki/Double-slit_experiment">Double Slit Experiment</a>.<br />
+        In the latter, photons sent through two slits build up an interference pattern, but the pattern disappears if a detector records which slit each one went through. Standard quantum mechanics describes this with a wave function that evolves smoothly and then seems to “collapse” to a single definite outcome when observed (either on the screen or in the detector).</div>
+    <div>As far as I know, there is no consensus on what causes the “collapse”. The explanations I’ve seen invoke consciousness, observation itself, or reject collapse altogether (many-worlds, Bohm, superdeterminism).</div>
+    <div>My suggestion is that the “collapse” is not a physical process that occurs at a particular place and time. It happens when something in abstract spacetime is able to pass through Hoffman’s <em>Interface</em>, and so be observed.</div>
+    <div>More precisely: “collapse” describes how spacetime (modelled using physicalSpace and physicalTime) is converted into perceived objects and events (in perceivedSpace and perceivedTime) by the <em>Interface</em>. The question “where and when does the wave function collapse?” is meaningless because it mixes the two kinds of space and time. In particular, the “collapse” is not something that happens to the wave function itself.</div>
+    <div>Notes:</div>
+    <ul>
+        <li>
+            The wave function and the related “sum over all paths” (Feynman’s path integral) belong to the mathematical model. That model has no <em>arrow</em>, no <em>here</em> and no <em>now</em>.
+        </li>
+        <li>
+            An outcome (a dot appearing on a screen or the reading of a detector) is a perceived event: definite, bounded, in a <em>here</em> and a <em>now</em>.
+        </li>
+        <li>
+            Different observers agree about outcomes because the underlying spacetime is the same, and their <em>Interfaces</em> are similarly constructed.
+        </li>
+    </ul>
+    <div>A few consequences, if this is correct:</div>
+    <ul>
+        <li>
+            Delayed-choice experiments, where a later choice seems to affect an earlier event, look less paradoxical, since “earlier” and “later” are perceivedTime notions applied to a mathematical description (physicalTime) that has no <em>now</em>.
+        </li>
+        <li>
+            Wave-like and particle-like properties belong to different levels of information in the domain of 
+            perception: the accumulated pattern and the individual dot. A paradox only arises (in the domain of perception) when the description proper to one level is applied to the other.
+        </li>
+        <li>
+            The Born rule, which is the formula that turns the model’s amplitudes into predicted frequencies of perceived events (here: dots at positions on the screen), is the quantitative translation rule across the <em>Interface</em>.<br />
+            <em>Note: this point was originally made by Claude. I now understand it better, but it needs checking.</em>
+        </li>
+    </ul>
+    <h2 id="my-assumptions" class="large">My assumptions</h2>
+    <div>I am currently assuming that:</div>
+    <ul>
+        <li>
+            spacetime (modelled by physicists) and perceived space and time are <strong>all real</strong>, with the <em>Interface</em> converting the former into the latter.
+        </li>
+        <li>
+            the reality beyond perception can only be known via the <em>Interface</em>, never directly. Physicists use mathematics to model spacetime, but
+            <ul style="margin-left:16px">
+                <li>spacetime is only part of ultimate reality,</li>
+                <li>the models are not spacetime itself, and</li>
+                <li>the models are necessarily incomplete.</li>
+            </ul>
+        </li>
+    </ul>
+    <div>These assumptions probably differ from those of both Hoffman and Kastrup. Note that I think of mathematics as a <em>tool for modelling</em> the reality discovered in real experiments, not as reality itself.</div>
+    <h2 id="what-this-leaves-open" class="large">What this leaves open</h2>
+    <ul>
+        <li>
+            <em>Why a particular dot lands in a particular place</em> on a single run. Current models give distributions, not individual outcomes.
+        </li>
+        <li>
+            <em>How</em> Hoffman’s <em>Interface</em> simplifies spacetime into space plus time.
+        </li>
+        <li>
+            <em>How</em> perceivedTime’s directional arrow arises, and how it relates to entropy. My current thinking is recorded in a 2026 essay: <a href="https://james-ingram-act-two.de/writings/SongSix/EvolvingIdeas/TheArrowOfTime/TheArrowOfTime.html">The Arrow of Time</a>.
+        </li>
+    </ul>
+    <h2 id="questions" class="large">Questions</h2>
+    <ol>
+        <li>Is it fair to say that the wave function and the path integral contain no <em>now</em>, or does the collapse postulate smuggle a time-ordering into the formalism that I am overlooking?
+        </li>
+        <li>Does my account differ from or conflict with any existing positions (Bohr’s emphasis on the whole experimental context, Rovelli’s relational quantum mechanics, QBism)? If so, how?
+        </li>
+        <li>As far as I know, this account makes no predictions that would differ from those of standard quantum mechanics. Could I be wrong about that? Does it suggest any new experiments?
+        </li>
+        <li>Is there any deeper link between the chunking of information in the <em>Interface</em> (the forming of higher-level concepts such as objects and events) and the form of the Born rule? This is speculative and may be naive. <em>Note: this question emerged during the discussion with Claude.</em>
+        </li>
+        <li>Does this relate to work being done elsewhere? If so, what do I need to read?
+        </li>
+    </ol>
+    <div>Thanks for reading this. I think an interdisciplinary approach is necessary if we are going to make any progress, so I’d be glad of any response, however brief.</div>
+    <div>
+        Yours sincerely,<br />
+        James Ingram<br />
+        <span class="small">6th December 2026</span>
+    </div>
+    <div class="small">
+        email: see the top of <a href="https://james-ingram-act-two.de/impressum/curriculumVitae.html">my CV</a><br />
+        website: https://james-ingram-act-two.de<br />
+        github: https://github.com/notator<br />
+        patreon: https://www.patreon.com/cw/JamesIngram503
+    </div>
+    <hr class="hrSection" />
+    <h2 id="responses-and-corrections" class="large">Responses, corrections etc.</h2>
+    <div>If permission is granted, responses will be recorded here with their date and the author’s name. No responses have appeared so far.</div>
+</body>
+</html>
