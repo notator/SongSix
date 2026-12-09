@@ -2,7 +2,7 @@
 
 See also **Current Assumptions and Definitions** below
 
-Claude says I should think about the following (re entropy):
+**Claude says I should think about the following (re entropy):**
 
 Claude says: I've been through all the entropy passages: the Notes section, the Heisenberg paragraph, the Probabilities section, the pump paragraph and the "always" open question. We've already covered the opening sentence ("running entropy backwards") and "not like energy". Here are the rest, in light of your two points.
 
